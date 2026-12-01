@@ -276,6 +276,30 @@
     "opacity": 100
   },
   {
+    "value": 2587,
+    "name": "Anamchara Inverted Agouti",
+    "tier": 5,
+    "opacity": 100
+  },
+  {
+    "value": 2588,
+    "name": "Anamchara Lupos",
+    "tier": 5,
+    "opacity": 100
+  },
+  {
+    "value": 2589,
+    "name": "Anamchara Shimmer",
+    "tier": 5,
+    "opacity": 100
+  },
+  {
+    "value": 2590,
+    "name": "Anamchara Wraith",
+    "tier": 5,
+    "opacity": 100
+  },
+  {
     "value": 951,
     "name": "Annwn Manicou",
     "tier": 3,
@@ -300,14 +324,62 @@
     "opacity": 100
   },
   {
+    "value": 2595,
+    "name": "Antumbra Aurora",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2599,
+    "name": "Antumbra Crescent",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2600,
+    "name": "Antumbra Crestline",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2596,
+    "name": "Antumbra Cross",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2601,
+    "name": "Antumbra Gallus",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2597,
+    "name": "Antumbra Gleam",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
     "value": 1339,
     "name": "Antumbra Orca",
     "tier": 3,
     "opacity": 100
   },
   {
+    "value": 2602,
+    "name": "Antumbra Ornate Blotches",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
     "value": 1340,
     "name": "Antumbra Ornate Waves",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2598,
+    "name": "Antumbra Pulse",
     "tier": 3,
     "opacity": 100
   },
@@ -344,6 +416,42 @@
   {
     "value": 2137,
     "name": "Aotrom Wild Stripes",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2376,
+    "name": "Apparition Crawl",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2374,
+    "name": "Apparition Ghast",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2372,
+    "name": "Apparition Inverted Agouti",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2377,
+    "name": "Apparition Notches",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2375,
+    "name": "Apparition Predator",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2373,
+    "name": "Apparition Wraith",
     "tier": 3,
     "opacity": 100
   },
@@ -450,6 +558,18 @@
     "opacity": 100
   },
   {
+    "value": 2409,
+    "name": "Argent Gentle Belly",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2425,
+    "name": "Argent Gentle Sides",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 2007,
     "name": "Argent Gentle Unders",
     "tier": 6,
@@ -492,6 +612,18 @@
     "opacity": 100
   },
   {
+    "value": 2517,
+    "name": "Argent Heavy Mask",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2410,
+    "name": "Argent Heavy Urajiro",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 2013,
     "name": "Argent Highlights",
     "tier": 6,
@@ -524,6 +656,12 @@
   {
     "value": 2018,
     "name": "Argent Irish",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2447,
+    "name": "Argent Irish Trim",
     "tier": 6,
     "opacity": 100
   },
@@ -566,6 +704,12 @@
   {
     "value": 2258,
     "name": "Argent Merle Scarce",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2569,
+    "name": "Argent Mustachio",
     "tier": 6,
     "opacity": 100
   },
@@ -642,8 +786,20 @@
     "opacity": 100
   },
   {
+    "value": 2468,
+    "name": "Argent Split Grizzle",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 2032,
     "name": "Argent Tamaskan Unders",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2476,
+    "name": "Argent Thorn",
     "tier": 6,
     "opacity": 100
   },
@@ -1002,6 +1158,18 @@
     "opacity": 100
   },
   {
+    "value": 2408,
+    "name": "Aspen Gentle Belly",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2436,
+    "name": "Aspen Gentle Sides",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 1163,
     "name": "Aspen Gentle Unders",
     "tier": 1,
@@ -1034,6 +1202,12 @@
   {
     "value": 1147,
     "name": "Aspen Heavy Husky",
+    "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2411,
+    "name": "Aspen Heavy Urajiro",
     "tier": 1,
     "opacity": 100
   },
@@ -1092,9 +1266,21 @@
     "opacity": 100
   },
   {
+    "value": 2452,
+    "name": "Aspen Irish Trim",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 1146,
     "name": "Aspen Light Husky",
     "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2540,
+    "name": "Aspen Light Points",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -1131,6 +1317,12 @@
     "value": 2274,
     "name": "Aspen Mosaic",
     "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2557,
+    "name": "Aspen Mustachio",
+    "tier": 1,
     "opacity": 100
   },
   {
@@ -1236,6 +1428,12 @@
     "opacity": 100
   },
   {
+    "value": 2467,
+    "name": "Aspen Split Grizzle",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 1825,
     "name": "Aspen Splotches",
     "tier": 3,
@@ -1251,6 +1449,12 @@
     "value": 1132,
     "name": "Aspen Tamaskan Unders",
     "tier": 7,
+    "opacity": 100
+  },
+  {
+    "value": 2477,
+    "name": "Aspen Thorn",
+    "tier": 0,
     "opacity": 100
   },
   {
@@ -1334,6 +1538,12 @@
   {
     "value": 536,
     "name": "Auburn Agouti",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2570,
+    "name": "Auburn Agouti Highlights",
     "tier": 6,
     "opacity": 100
   },
@@ -1422,6 +1632,12 @@
     "opacity": 100
   },
   {
+    "value": 2541,
+    "name": "Auburn Full Dorsal",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 946,
     "name": "Auburn Ghast",
     "tier": 6,
@@ -1440,6 +1656,12 @@
     "opacity": 100
   },
   {
+    "value": 2516,
+    "name": "Auburn Heavy Mask",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 526,
     "name": "Auburn Inverted Cross",
     "tier": 6,
@@ -1448,6 +1670,12 @@
   {
     "value": 1835,
     "name": "Auburn Leopard Shark",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2539,
+    "name": "Auburn Light Points",
     "tier": 6,
     "opacity": 100
   },
@@ -1740,6 +1968,18 @@
     "opacity": 100
   },
   {
+    "value": 2407,
+    "name": "Beige Gentle Belly",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2437,
+    "name": "Beige Gentle Sides",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 764,
     "name": "Beige Gentle Unders",
     "tier": 1,
@@ -1772,6 +2012,12 @@
   {
     "value": 622,
     "name": "Beige Heavy Husky",
+    "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2412,
+    "name": "Beige Heavy Urajiro",
     "tier": 1,
     "opacity": 100
   },
@@ -1818,6 +2064,12 @@
     "opacity": 100
   },
   {
+    "value": 2453,
+    "name": "Beige Irish Trim",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 623,
     "name": "Beige Light Husky",
     "tier": 1,
@@ -1844,6 +2096,12 @@
   {
     "value": 624,
     "name": "Beige Medium Husky",
+    "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2558,
+    "name": "Beige Mustachio",
     "tier": 1,
     "opacity": 100
   },
@@ -1926,9 +2184,21 @@
     "opacity": 100
   },
   {
+    "value": 2466,
+    "name": "Beige Split Grizzle",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 676,
     "name": "Beige Tamaskan Unders",
     "tier": 7,
+    "opacity": 100
+  },
+  {
+    "value": 2478,
+    "name": "Beige Thorn",
+    "tier": 0,
     "opacity": 100
   },
   {
@@ -2130,6 +2400,12 @@
     "opacity": 100
   },
   {
+    "value": 2586,
+    "name": "Black Agouti Highlights",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 1454,
     "name": "Black Arapawa Coat",
     "tier": 8,
@@ -2310,6 +2586,12 @@
     "opacity": 100
   },
   {
+    "value": 2556,
+    "name": "Black Full Dorsal",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 573,
     "name": "Black Full Mask",
     "tier": 0,
@@ -2376,9 +2658,21 @@
     "opacity": 100
   },
   {
+    "value": 2483,
+    "name": "Black Half Tail",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 566,
     "name": "Black Head Stripe",
     "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2500,
+    "name": "Black Heavy Mask",
+    "tier": 0,
     "opacity": 100
   },
   {
@@ -2403,6 +2697,12 @@
     "value": 1827,
     "name": "Black Leopard Shark",
     "tier": 2,
+    "opacity": 100
+  },
+  {
+    "value": 2538,
+    "name": "Black Light Points",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -2457,6 +2757,12 @@
     "value": 2278,
     "name": "Black Mosaic",
     "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2559,
+    "name": "Black Mustachio",
+    "tier": 1,
     "opacity": 100
   },
   {
@@ -2640,6 +2946,12 @@
     "opacity": 100
   },
   {
+    "value": 2494,
+    "name": "Black Soft Shoulders",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 543,
     "name": "Black Spectacles",
     "tier": 1,
@@ -2732,6 +3044,12 @@
   {
     "value": 519,
     "name": "Brown Agouti",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2585,
+    "name": "Brown Agouti Highlights",
     "tier": 0,
     "opacity": 100
   },
@@ -2910,6 +3228,12 @@
     "opacity": 100
   },
   {
+    "value": 2555,
+    "name": "Brown Full Dorsal",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 498,
     "name": "Brown Full Mask",
     "tier": 0,
@@ -2976,9 +3300,21 @@
     "opacity": 100
   },
   {
+    "value": 2484,
+    "name": "Brown Half Tail",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 491,
     "name": "Brown Head Stripe",
     "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2501,
+    "name": "Brown Heavy Mask",
+    "tier": 0,
     "opacity": 100
   },
   {
@@ -3003,6 +3339,12 @@
     "value": 1828,
     "name": "Brown Leopard Shark",
     "tier": 2,
+    "opacity": 100
+  },
+  {
+    "value": 2537,
+    "name": "Brown Light Points",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -3210,6 +3552,12 @@
     "opacity": 100
   },
   {
+    "value": 2495,
+    "name": "Brown Soft Shoulders",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 1822,
     "name": "Brown Splotches",
     "tier": 3,
@@ -3350,6 +3698,12 @@
   {
     "value": 1241,
     "name": "Cedar Agouti",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2584,
+    "name": "Cedar Agouti Highlights",
     "tier": 0,
     "opacity": 100
   },
@@ -3498,9 +3852,27 @@
     "opacity": 100
   },
   {
+    "value": 2554,
+    "name": "Cedar Full Dorsal",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 2283,
     "name": "Cedar Gallus",
     "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2406,
+    "name": "Cedar Gentle Belly",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2438,
+    "name": "Cedar Gentle Sides",
+    "tier": 0,
     "opacity": 100
   },
   {
@@ -3534,8 +3906,20 @@
     "opacity": 100
   },
   {
+    "value": 2485,
+    "name": "Cedar Half Tail",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 1207,
     "name": "Cedar Heavy Husky",
+    "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2413,
+    "name": "Cedar Heavy Urajiro",
     "tier": 1,
     "opacity": 100
   },
@@ -3576,9 +3960,21 @@
     "opacity": 100
   },
   {
+    "value": 2454,
+    "name": "Cedar Irish Trim",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 1206,
     "name": "Cedar Light Husky",
     "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2536,
+    "name": "Cedar Light Points",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -3621,6 +4017,12 @@
     "value": 2282,
     "name": "Cedar Mosaic",
     "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2560,
+    "name": "Cedar Mustachio",
+    "tier": 1,
     "opacity": 100
   },
   {
@@ -3726,6 +4128,12 @@
     "opacity": 100
   },
   {
+    "value": 2465,
+    "name": "Cedar Split Grizzle",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 1821,
     "name": "Cedar Splotches",
     "tier": 3,
@@ -3747,6 +4155,12 @@
     "value": 1190,
     "name": "Cedar Tamaskan Unders",
     "tier": 7,
+    "opacity": 100
+  },
+  {
+    "value": 2479,
+    "name": "Cedar Thorn",
+    "tier": 0,
     "opacity": 100
   },
   {
@@ -3954,6 +4368,12 @@
     "opacity": 100
   },
   {
+    "value": 2535,
+    "name": "Cocoa Light Points",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 1104,
     "name": "Cocoa Limbs",
     "tier": 6,
@@ -3962,6 +4382,12 @@
   {
     "value": 1103,
     "name": "Cocoa Lupos",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2568,
+    "name": "Cocoa Mustachio",
     "tier": 6,
     "opacity": 100
   },
@@ -4050,6 +4476,12 @@
     "opacity": 100
   },
   {
+    "value": 2379,
+    "name": "Corrupt Crawl",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
     "value": 1530,
     "name": "Corrupt Ghast",
     "tier": 3,
@@ -4058,6 +4490,12 @@
   {
     "value": 1527,
     "name": "Corrupt Gleam",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2378,
+    "name": "Corrupt Notches",
     "tier": 3,
     "opacity": 100
   },
@@ -4200,6 +4638,18 @@
     "opacity": 100
   },
   {
+    "value": 2405,
+    "name": "Cream Gentle Belly",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2439,
+    "name": "Cream Gentle Sides",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 765,
     "name": "Cream Gentle Unders",
     "tier": 1,
@@ -4232,6 +4682,12 @@
   {
     "value": 442,
     "name": "Cream Heavy Husky",
+    "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2414,
+    "name": "Cream Heavy Urajiro",
     "tier": 1,
     "opacity": 100
   },
@@ -4290,9 +4746,21 @@
     "opacity": 100
   },
   {
+    "value": 2455,
+    "name": "Cream Irish Trim",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 441,
     "name": "Cream Light Husky",
     "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2534,
+    "name": "Cream Light Points",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -4341,6 +4809,12 @@
     "value": 2245,
     "name": "Cream Merle Scarce",
     "tier": 2,
+    "opacity": 100
+  },
+  {
+    "value": 2561,
+    "name": "Cream Mustachio",
+    "tier": 1,
     "opacity": 100
   },
   {
@@ -4434,9 +4908,21 @@
     "opacity": 100
   },
   {
+    "value": 2464,
+    "name": "Cream Split Grizzle",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 677,
     "name": "Cream Tamaskan Unders",
     "tier": 7,
+    "opacity": 100
+  },
+  {
+    "value": 2480,
+    "name": "Cream Thorn",
+    "tier": 0,
     "opacity": 100
   },
   {
@@ -4692,6 +5178,12 @@
     "opacity": 100
   },
   {
+    "value": 2583,
+    "name": "Dark Brown Agouti Highlights",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 1456,
     "name": "Dark Brown Arapawa Coat",
     "tier": 8,
@@ -4836,6 +5328,12 @@
     "opacity": 100
   },
   {
+    "value": 2553,
+    "name": "Dark Brown Full Dorsal",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 387,
     "name": "Dark Brown Full Rump",
     "tier": 1,
@@ -4896,9 +5394,21 @@
     "opacity": 100
   },
   {
+    "value": 2486,
+    "name": "Dark Brown Half Tail",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 396,
     "name": "Dark Brown Head Stripe",
     "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2502,
+    "name": "Dark Brown Heavy Mask",
+    "tier": 0,
     "opacity": 100
   },
   {
@@ -4917,6 +5427,12 @@
     "value": 1829,
     "name": "Dark Brown Leopard Shark",
     "tier": 2,
+    "opacity": 100
+  },
+  {
+    "value": 2533,
+    "name": "Dark Brown Light Points",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -5121,6 +5637,12 @@
     "value": 757,
     "name": "Dark Brown Snout",
     "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2496,
+    "name": "Dark Brown Soft Shoulders",
+    "tier": 0,
     "opacity": 100
   },
   {
@@ -5346,6 +5868,18 @@
     "opacity": 100
   },
   {
+    "value": 2404,
+    "name": "Deira Gentle Belly",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2426,
+    "name": "Deira Gentle Sides",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 761,
     "name": "Deira Gentle Unders",
     "tier": 6,
@@ -5366,6 +5900,12 @@
   {
     "value": 359,
     "name": "Deira Heavy Husky",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2415,
+    "name": "Deira Heavy Urajiro",
     "tier": 6,
     "opacity": 100
   },
@@ -5480,6 +6020,12 @@
   {
     "value": 352,
     "name": "Deira Spectacles",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2469,
+    "name": "Deira Split Grizzle",
     "tier": 6,
     "opacity": 100
   },
@@ -5700,6 +6246,12 @@
     "opacity": 100
   },
   {
+    "value": 2571,
+    "name": "Dinar Agouti Highlights",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 1472,
     "name": "Dinar Arapawa Coat",
     "tier": 6,
@@ -5802,6 +6354,12 @@
     "opacity": 100
   },
   {
+    "value": 2542,
+    "name": "Dinar Full Dorsal",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 330,
     "name": "Dinar Half Cape",
     "tier": 6,
@@ -5810,6 +6368,12 @@
   {
     "value": 329,
     "name": "Dinar Half Dorsal",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2515,
+    "name": "Dinar Heavy Mask",
     "tier": 6,
     "opacity": 100
   },
@@ -5834,6 +6398,12 @@
   {
     "value": 1836,
     "name": "Dinar Leopard Shark",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2532,
+    "name": "Dinar Light Points",
     "tier": 6,
     "opacity": 100
   },
@@ -5888,6 +6458,12 @@
   {
     "value": 323,
     "name": "Dinar Shoulders",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2493,
+    "name": "Dinar Soft Shoulders",
     "tier": 6,
     "opacity": 100
   },
@@ -6012,6 +6588,24 @@
     "opacity": 100
   },
   {
+    "value": 2543,
+    "name": "Doubloon Full Dorsal",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2403,
+    "name": "Doubloon Gentle Belly",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2427,
+    "name": "Doubloon Gentle Sides",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 762,
     "name": "Doubloon Gentle Unders",
     "tier": 6,
@@ -6044,6 +6638,12 @@
   {
     "value": 304,
     "name": "Doubloon Heavy Husky",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2416,
+    "name": "Doubloon Heavy Urajiro",
     "tier": 6,
     "opacity": 100
   },
@@ -6152,6 +6752,12 @@
   {
     "value": 299,
     "name": "Doubloon Socks",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2470,
+    "name": "Doubloon Split Grizzle",
     "tier": 6,
     "opacity": 100
   },
@@ -6282,6 +6888,18 @@
     "opacity": 100
   },
   {
+    "value": 2402,
+    "name": "Ducat Gentle Belly",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2428,
+    "name": "Ducat Gentle Sides",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 763,
     "name": "Ducat Gentle Unders",
     "tier": 6,
@@ -6308,6 +6926,12 @@
   {
     "value": 278,
     "name": "Ducat Heavy Husky",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2417,
+    "name": "Ducat Heavy Urajiro",
     "tier": 6,
     "opacity": 100
   },
@@ -6426,6 +7050,12 @@
     "opacity": 100
   },
   {
+    "value": 2471,
+    "name": "Ducat Split Grizzle",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 685,
     "name": "Ducat Tamaskan Unders",
     "tier": 6,
@@ -6504,6 +7134,12 @@
     "opacity": 100
   },
   {
+    "value": 2572,
+    "name": "Ebony Agouti Highlights",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 2132,
     "name": "Ebony Cape",
     "tier": 8,
@@ -6546,6 +7182,12 @@
     "opacity": 100
   },
   {
+    "value": 2544,
+    "name": "Ebony Full Dorsal",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 2130,
     "name": "Ebony Half Dorsal",
     "tier": 8,
@@ -6561,6 +7203,12 @@
     "value": 2052,
     "name": "Ebony Leopard Shark",
     "tier": 2,
+    "opacity": 100
+  },
+  {
+    "value": 2531,
+    "name": "Ebony Light Points",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -6774,8 +7422,20 @@
     "opacity": 100
   },
   {
+    "value": 2383,
+    "name": "Ghost Crawl",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
     "value": 995,
     "name": "Ghost Medium Husky",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2382,
+    "name": "Ghost Notches",
     "tier": 3,
     "opacity": 100
   },
@@ -6870,6 +7530,12 @@
     "opacity": 100
   },
   {
+    "value": 2582,
+    "name": "Gold Agouti Highlights",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 1460,
     "name": "Gold Arapawa Coat",
     "tier": 8,
@@ -6954,6 +7620,18 @@
     "opacity": 100
   },
   {
+    "value": 2401,
+    "name": "Gold Gentle Belly",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2440,
+    "name": "Gold Gentle Sides",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 1280,
     "name": "Gold Gentle Unders",
     "tier": 1,
@@ -6974,6 +7652,18 @@
   {
     "value": 1269,
     "name": "Gold Heavy Husky",
+    "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2503,
+    "name": "Gold Heavy Mask",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2418,
+    "name": "Gold Heavy Urajiro",
     "tier": 1,
     "opacity": 100
   },
@@ -7008,9 +7698,21 @@
     "opacity": 100
   },
   {
+    "value": 2456,
+    "name": "Gold Irish Trim",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 1268,
     "name": "Gold Light Husky",
     "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2530,
+    "name": "Gold Light Points",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -7040,6 +7742,12 @@
   {
     "value": 1267,
     "name": "Gold Medium Husky",
+    "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2562,
+    "name": "Gold Mustachio",
     "tier": 1,
     "opacity": 100
   },
@@ -7131,6 +7839,18 @@
     "value": 1254,
     "name": "Gold Socks",
     "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2497,
+    "name": "Gold Soft Shoulders",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2463,
+    "name": "Gold Split Grizzle",
+    "tier": 0,
     "opacity": 100
   },
   {
@@ -7238,6 +7958,12 @@
   {
     "value": 264,
     "name": "Gray Agouti",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2581,
+    "name": "Gray Agouti Highlights",
     "tier": 0,
     "opacity": 100
   },
@@ -7350,6 +8076,12 @@
     "opacity": 100
   },
   {
+    "value": 2441,
+    "name": "Gray Gentle Sides",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 251,
     "name": "Gray Half Cape",
     "tier": 0,
@@ -7370,6 +8102,12 @@
   {
     "value": 248,
     "name": "Gray Half Saddle",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2504,
+    "name": "Gray Heavy Mask",
     "tier": 0,
     "opacity": 100
   },
@@ -7413,6 +8151,12 @@
     "value": 1830,
     "name": "Gray Leopard Shark",
     "tier": 2,
+    "opacity": 100
+  },
+  {
+    "value": 2529,
+    "name": "Gray Light Points",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -7518,6 +8262,12 @@
     "opacity": 100
   },
   {
+    "value": 2498,
+    "name": "Gray Soft Shoulders",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 679,
     "name": "Gray Tamaskan Unders",
     "tier": 7,
@@ -7620,8 +8370,20 @@
     "opacity": 100
   },
   {
+    "value": 2380,
+    "name": "Hecate Crawl",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
     "value": 1935,
     "name": "Hecate Inverted Cross",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2381,
+    "name": "Hecate Notches",
     "tier": 3,
     "opacity": 100
   },
@@ -7736,6 +8498,12 @@
   {
     "value": 234,
     "name": "Honey Agouti",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2580,
+    "name": "Honey Agouti Highlights",
     "tier": 0,
     "opacity": 100
   },
@@ -7878,6 +8646,24 @@
     "opacity": 100
   },
   {
+    "value": 2552,
+    "name": "Honey Full Dorsal",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2400,
+    "name": "Honey Gentle Belly",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2442,
+    "name": "Honey Gentle Sides",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 766,
     "name": "Honey Gentle Unders",
     "tier": 1,
@@ -7910,6 +8696,18 @@
   {
     "value": 208,
     "name": "Honey Heavy Husky",
+    "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2505,
+    "name": "Honey Heavy Mask",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2419,
+    "name": "Honey Heavy Urajiro",
     "tier": 1,
     "opacity": 100
   },
@@ -7971,6 +8769,12 @@
     "value": 207,
     "name": "Honey Light Husky",
     "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2528,
+    "name": "Honey Light Points",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -8106,9 +8910,21 @@
     "opacity": 100
   },
   {
+    "value": 2499,
+    "name": "Honey Soft Shoulders",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 198,
     "name": "Honey Spectacles",
     "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2462,
+    "name": "Honey Split Grizzle",
+    "tier": 0,
     "opacity": 100
   },
   {
@@ -8298,6 +9114,12 @@
     "opacity": 100
   },
   {
+    "value": 2573,
+    "name": "Iridium Agouti Highlights",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 1573,
     "name": "Iridium Arapawa Coat",
     "tier": 6,
@@ -8412,6 +9234,12 @@
     "opacity": 100
   },
   {
+    "value": 2514,
+    "name": "Iridium Heavy Mask",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 1590,
     "name": "Iridium Inuit Unders",
     "tier": 6,
@@ -8432,6 +9260,12 @@
   {
     "value": 1837,
     "name": "Iridium Leopard Shark",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2527,
+    "name": "Iridium Light Points",
     "tier": 6,
     "opacity": 100
   },
@@ -8522,6 +9356,12 @@
   {
     "value": 1606,
     "name": "Iridium Smudge Heavy",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2492,
+    "name": "Iridium Soft Shoulders",
     "tier": 6,
     "opacity": 100
   },
@@ -8724,6 +9564,12 @@
     "opacity": 100
   },
   {
+    "value": 2574,
+    "name": "Lilac Agouti Highlights",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 2120,
     "name": "Lilac Arapawa Coat",
     "tier": 8,
@@ -8772,9 +9618,21 @@
     "opacity": 100
   },
   {
+    "value": 2448,
+    "name": "Lilac Irish Trim",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 2063,
     "name": "Lilac Leopard Shark",
     "tier": 2,
+    "opacity": 100
+  },
+  {
+    "value": 2526,
+    "name": "Lilac Light Points",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -8886,6 +9744,12 @@
     "opacity": 100
   },
   {
+    "value": 2435,
+    "name": "Lily Gentle Sides",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 1557,
     "name": "Lily Highlights",
     "tier": 6,
@@ -8900,6 +9764,12 @@
   {
     "value": 1559,
     "name": "Lily Inverted Panda",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2525,
+    "name": "Lily Light Points",
     "tier": 6,
     "opacity": 100
   },
@@ -9180,6 +10050,18 @@
     "opacity": 100
   },
   {
+    "value": 2399,
+    "name": "Magnolia Gentle Belly",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2434,
+    "name": "Magnolia Gentle Sides",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 1871,
     "name": "Magnolia Grizzle",
     "tier": 8,
@@ -9207,6 +10089,18 @@
     "value": 1875,
     "name": "Magnolia Irish",
     "tier": 8,
+    "opacity": 100
+  },
+  {
+    "value": 2449,
+    "name": "Magnolia Irish Trim",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2524,
+    "name": "Magnolia Light Points",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -9249,6 +10143,12 @@
     "value": 1882,
     "name": "Magnolia Soay Unders",
     "tier": 8,
+    "opacity": 100
+  },
+  {
+    "value": 2472,
+    "name": "Magnolia Split Grizzle",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -9324,6 +10224,12 @@
     "opacity": 100
   },
   {
+    "value": 2429,
+    "name": "Marble Gentle Sides",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 1971,
     "name": "Marble Half Cape",
     "tier": 6,
@@ -9338,6 +10244,12 @@
   {
     "value": 1973,
     "name": "Marble Half Mask",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2513,
+    "name": "Marble Heavy Mask",
     "tier": 6,
     "opacity": 100
   },
@@ -9423,6 +10335,30 @@
     "value": 1987,
     "name": "Marble Wolverine",
     "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2388,
+    "name": "Meniscus Freckles",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2390,
+    "name": "Meniscus Inverted Cross",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2391,
+    "name": "Meniscus Inverted Epoch",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2389,
+    "name": "Meniscus Streaks",
+    "tier": 3,
     "opacity": 100
   },
   {
@@ -9858,6 +10794,12 @@
     "opacity": 100
   },
   {
+    "value": 2579,
+    "name": "Nocturne Agouti Highlights",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 1612,
     "name": "Nocturne Back",
     "tier": 0,
@@ -9894,6 +10836,12 @@
     "opacity": 100
   },
   {
+    "value": 2384,
+    "name": "Nocturne Crawl",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
     "value": 1628,
     "name": "Nocturne Dilution",
     "tier": 0,
@@ -9908,6 +10856,12 @@
   {
     "value": 1631,
     "name": "Nocturne Elbow Patch",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2551,
+    "name": "Nocturne Full Dorsal",
     "tier": 0,
     "opacity": 100
   },
@@ -9936,6 +10890,12 @@
     "opacity": 100
   },
   {
+    "value": 2488,
+    "name": "Nocturne Half Tail",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 2231,
     "name": "Nocturne Inverted Brindle",
     "tier": 4,
@@ -9957,6 +10917,12 @@
     "value": 1648,
     "name": "Nocturne Mantle",
     "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2385,
+    "name": "Nocturne Notches",
+    "tier": 3,
     "opacity": 100
   },
   {
@@ -10146,8 +11112,92 @@
     "opacity": 100
   },
   {
+    "value": 2619,
+    "name": "Pennant Aurora",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2617,
+    "name": "Pennant Crescent",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2618,
+    "name": "Pennant Crestline",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2620,
+    "name": "Pennant Cross",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2616,
+    "name": "Pennant Gallus",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2621,
+    "name": "Pennant Gleam",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2615,
+    "name": "Pennant Orca",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2613,
+    "name": "Pennant Ornate Blotches",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2614,
+    "name": "Pennant Ornate Waves",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2622,
+    "name": "Pennant Pulse",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2612,
+    "name": "Pennant Shimmer",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2611,
+    "name": "Pennant Unders",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 992,
     "name": "Penumbra Aurora",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2604,
+    "name": "Penumbra Crescent",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2605,
+    "name": "Penumbra Crestline",
     "tier": 3,
     "opacity": 100
   },
@@ -10158,8 +11208,32 @@
     "opacity": 100
   },
   {
+    "value": 2606,
+    "name": "Penumbra Gallus",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
     "value": 989,
     "name": "Penumbra Gleam",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2607,
+    "name": "Penumbra Orca",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2603,
+    "name": "Penumbra Ornate Blotches",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2608,
+    "name": "Penumbra Ornate Waves",
     "tier": 3,
     "opacity": 100
   },
@@ -10170,9 +11244,27 @@
     "opacity": 100
   },
   {
+    "value": 2609,
+    "name": "Penumbra Shimmer",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
+    "value": 2610,
+    "name": "Penumbra Unders",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
     "value": 1610,
     "name": "Pumice Agouti",
     "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2575,
+    "name": "Pumice Agouti Highlights",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -10242,6 +11334,12 @@
     "opacity": 100
   },
   {
+    "value": 2387,
+    "name": "Pumice Crawl",
+    "tier": 3,
+    "opacity": 100
+  },
+  {
     "value": 1676,
     "name": "Pumice Cross",
     "tier": 1,
@@ -10254,9 +11352,21 @@
     "opacity": 100
   },
   {
+    "value": 2545,
+    "name": "Pumice Full Dorsal",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 1679,
     "name": "Pumice Full Rump",
     "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2398,
+    "name": "Pumice Gentle Belly",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -10308,9 +11418,21 @@
     "opacity": 100
   },
   {
+    "value": 2523,
+    "name": "Pumice Light Points",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 1649,
     "name": "Pumice Mantle",
     "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2567,
+    "name": "Pumice Mustachio",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -10323,6 +11445,12 @@
     "value": 1653,
     "name": "Pumice Neck Band",
     "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2386,
+    "name": "Pumice Notches",
+    "tier": 3,
     "opacity": 100
   },
   {
@@ -10388,6 +11516,12 @@
   {
     "value": 189,
     "name": "Red Agouti",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2578,
+    "name": "Red Agouti Highlights",
     "tier": 0,
     "opacity": 100
   },
@@ -10482,6 +11616,18 @@
     "opacity": 100
   },
   {
+    "value": 2550,
+    "name": "Red Full Dorsal",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2443,
+    "name": "Red Gentle Sides",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 938,
     "name": "Red Ghast",
     "tier": 3,
@@ -10496,6 +11642,12 @@
   {
     "value": 180,
     "name": "Red Half Mask",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2506,
+    "name": "Red Heavy Mask",
     "tier": 0,
     "opacity": 100
   },
@@ -10521,6 +11673,12 @@
     "value": 1834,
     "name": "Red Leopard Shark",
     "tier": 2,
+    "opacity": 100
+  },
+  {
+    "value": 2522,
+    "name": "Red Light Points",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -10716,6 +11874,12 @@
     "opacity": 100
   },
   {
+    "value": 2576,
+    "name": "Rufous Agouti Highlights",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 1475,
     "name": "Rufous Arapawa Coat",
     "tier": 6,
@@ -10776,6 +11940,12 @@
     "opacity": 100
   },
   {
+    "value": 2546,
+    "name": "Rufous Full Dorsal",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 1058,
     "name": "Rufous Ghast",
     "tier": 6,
@@ -10794,6 +11964,12 @@
     "opacity": 100
   },
   {
+    "value": 2512,
+    "name": "Rufous Heavy Mask",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 1048,
     "name": "Rufous Inverted Cross",
     "tier": 6,
@@ -10802,6 +11978,12 @@
   {
     "value": 1838,
     "name": "Rufous Leopard Shark",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2521,
+    "name": "Rufous Light Points",
     "tier": 6,
     "opacity": 100
   },
@@ -10986,6 +12168,18 @@
     "opacity": 100
   },
   {
+    "value": 2397,
+    "name": "Saffron Gentle Belly",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2430,
+    "name": "Saffron Gentle Sides",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 1066,
     "name": "Saffron Gentle Unders",
     "tier": 6,
@@ -11012,6 +12206,12 @@
   {
     "value": 1070,
     "name": "Saffron Heavy Husky",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2420,
+    "name": "Saffron Heavy Urajiro",
     "tier": 6,
     "opacity": 100
   },
@@ -11096,6 +12296,12 @@
   {
     "value": 1080,
     "name": "Saffron Socks",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2473,
+    "name": "Saffron Split Grizzle",
     "tier": 6,
     "opacity": 100
   },
@@ -11196,6 +12402,18 @@
     "opacity": 100
   },
   {
+    "value": 2396,
+    "name": "Salt Gentle Belly",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2433,
+    "name": "Salt Gentle Sides",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 2088,
     "name": "Salt Grizzle",
     "tier": 8,
@@ -11229,6 +12447,12 @@
     "value": 2086,
     "name": "Salt Irish",
     "tier": 8,
+    "opacity": 100
+  },
+  {
+    "value": 2450,
+    "name": "Salt Irish Trim",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -11277,6 +12501,12 @@
     "value": 2095,
     "name": "Salt Soay Unders",
     "tier": 8,
+    "opacity": 100
+  },
+  {
+    "value": 2474,
+    "name": "Salt Split Grizzle",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -11526,6 +12756,12 @@
     "opacity": 100
   },
   {
+    "value": 2547,
+    "name": "Sepia Full Dorsal",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 163,
     "name": "Sepia Half Cape",
     "tier": 6,
@@ -11582,6 +12818,12 @@
   {
     "value": 997,
     "name": "Shedua Agouti",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2577,
+    "name": "Shedua Agouti Highlights",
     "tier": 6,
     "opacity": 100
   },
@@ -11688,6 +12930,12 @@
     "opacity": 100
   },
   {
+    "value": 2548,
+    "name": "Shedua Full Dorsal",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 1012,
     "name": "Shedua Half Cape",
     "tier": 6,
@@ -11696,6 +12944,12 @@
   {
     "value": 1013,
     "name": "Shedua Half Dorsal",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2511,
+    "name": "Shedua Heavy Mask",
     "tier": 6,
     "opacity": 100
   },
@@ -11720,6 +12974,12 @@
   {
     "value": 1839,
     "name": "Shedua Leopard Shark",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2520,
+    "name": "Shedua Light Points",
     "tier": 6,
     "opacity": 100
   },
@@ -11786,6 +13046,12 @@
   {
     "value": 1024,
     "name": "Shedua Shoulders",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2491,
+    "name": "Shedua Soft Shoulders",
     "tier": 6,
     "opacity": 100
   },
@@ -11946,6 +13212,18 @@
     "opacity": 100
   },
   {
+    "value": 2395,
+    "name": "Shell Gentle Belly",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2444,
+    "name": "Shell Gentle Sides",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 1680,
     "name": "Shell Gentle Unders",
     "tier": 1,
@@ -11988,6 +13266,18 @@
     "opacity": 100
   },
   {
+    "value": 2507,
+    "name": "Shell Heavy Mask",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2421,
+    "name": "Shell Heavy Urajiro",
+    "tier": 1,
+    "opacity": 100
+  },
+  {
     "value": 1685,
     "name": "Shell Highlights",
     "tier": 1,
@@ -12020,6 +13310,12 @@
   {
     "value": 1646,
     "name": "Shell Irish",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2457,
+    "name": "Shell Irish Trim",
     "tier": 0,
     "opacity": 100
   },
@@ -12063,6 +13359,12 @@
     "value": 2250,
     "name": "Shell Merle Scarce",
     "tier": 2,
+    "opacity": 100
+  },
+  {
+    "value": 2563,
+    "name": "Shell Mustachio",
+    "tier": 1,
     "opacity": 100
   },
   {
@@ -12138,9 +13440,21 @@
     "opacity": 100
   },
   {
+    "value": 2461,
+    "name": "Shell Split Grizzle",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 1719,
     "name": "Shell Tamaskan Unders",
     "tier": 7,
+    "opacity": 100
+  },
+  {
+    "value": 2481,
+    "name": "Shell Thorn",
+    "tier": 0,
     "opacity": 100
   },
   {
@@ -12354,6 +13668,18 @@
     "opacity": 100
   },
   {
+    "value": 2489,
+    "name": "Silver Half Tail",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2510,
+    "name": "Silver Heavy Mask",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 674,
     "name": "Silver Inuit Unders",
     "tier": 6,
@@ -12374,6 +13700,12 @@
   {
     "value": 142,
     "name": "Silver Mask",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2566,
+    "name": "Silver Mustachio",
     "tier": 6,
     "opacity": 100
   },
@@ -12510,6 +13842,30 @@
     "opacity": 100
   },
   {
+    "value": 2591,
+    "name": "Sionnach Argus",
+    "tier": 5,
+    "opacity": 100
+  },
+  {
+    "value": 2592,
+    "name": "Sionnach Cougar",
+    "tier": 5,
+    "opacity": 100
+  },
+  {
+    "value": 2593,
+    "name": "Sionnach Gallus",
+    "tier": 5,
+    "opacity": 100
+  },
+  {
+    "value": 2594,
+    "name": "Sionnach Shadow",
+    "tier": 5,
+    "opacity": 100
+  },
+  {
     "value": 1407,
     "name": "Spore Cross",
     "tier": 3,
@@ -12560,6 +13916,18 @@
   {
     "value": 945,
     "name": "Sterling Ghast",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2490,
+    "name": "Sterling Half Tail",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2509,
+    "name": "Sterling Heavy Mask",
     "tier": 6,
     "opacity": 100
   },
@@ -12794,6 +14162,12 @@
   {
     "value": 835,
     "name": "Tuff Lupos",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2565,
+    "name": "Tuff Mustachio",
     "tier": 6,
     "opacity": 100
   },
@@ -13200,6 +14574,18 @@
     "opacity": 100
   },
   {
+    "value": 2394,
+    "name": "White Gentle Belly",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2445,
+    "name": "White Gentle Sides",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 767,
     "name": "White Gentle Unders",
     "tier": 1,
@@ -13242,8 +14628,26 @@
     "opacity": 100
   },
   {
+    "value": 2487,
+    "name": "White Half Tail",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 27,
     "name": "White Heavy Husky",
+    "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2508,
+    "name": "White Heavy Mask",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2422,
+    "name": "White Heavy Urajiro",
     "tier": 1,
     "opacity": 100
   },
@@ -13292,6 +14696,12 @@
   {
     "value": 33,
     "name": "White Irish",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2458,
+    "name": "White Irish Trim",
     "tier": 0,
     "opacity": 100
   },
@@ -13353,6 +14763,12 @@
     "value": 2253,
     "name": "White Merle Scarce",
     "tier": 2,
+    "opacity": 100
+  },
+  {
+    "value": 2564,
+    "name": "White Mustachio",
+    "tier": 1,
     "opacity": 100
   },
   {
@@ -13476,6 +14892,12 @@
     "opacity": 100
   },
   {
+    "value": 2460,
+    "name": "White Split Grizzle",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 11,
     "name": "White Tail Tip",
     "tier": 0,
@@ -13485,6 +14907,12 @@
     "value": 681,
     "name": "White Tamaskan Unders",
     "tier": 7,
+    "opacity": 100
+  },
+  {
+    "value": 2482,
+    "name": "White Thorn",
+    "tier": 0,
     "opacity": 100
   },
   {
@@ -13656,9 +15084,27 @@
     "opacity": 100
   },
   {
+    "value": 2393,
+    "name": "Xanthic Gentle Belly",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2432,
+    "name": "Xanthic Gentle Sides",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 2070,
     "name": "Xanthic Grizzle",
     "tier": 8,
+    "opacity": 100
+  },
+  {
+    "value": 2423,
+    "name": "Xanthic Heavy Urajiro",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -13689,6 +15135,18 @@
     "value": 2072,
     "name": "Xanthic Irish",
     "tier": 8,
+    "opacity": 100
+  },
+  {
+    "value": 2451,
+    "name": "Xanthic Irish Trim",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2519,
+    "name": "Xanthic Light Points",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -13749,6 +15207,12 @@
     "value": 2083,
     "name": "Xanthic Soay Unders",
     "tier": 8,
+    "opacity": 100
+  },
+  {
+    "value": 2475,
+    "name": "Xanthic Split Grizzle",
+    "tier": 6,
     "opacity": 100
   },
   {
@@ -13866,6 +15330,24 @@
     "opacity": 100
   },
   {
+    "value": 2549,
+    "name": "Yellow Full Dorsal",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2392,
+    "name": "Yellow Gentle Belly",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
+    "value": 2446,
+    "name": "Yellow Gentle Sides",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 768,
     "name": "Yellow Gentle Unders",
     "tier": 1,
@@ -13898,6 +15380,12 @@
   {
     "value": 86,
     "name": "Yellow Heavy Husky",
+    "tier": 1,
+    "opacity": 100
+  },
+  {
+    "value": 2424,
+    "name": "Yellow Heavy Urajiro",
     "tier": 1,
     "opacity": 100
   },
@@ -14028,6 +15516,12 @@
     "opacity": 100
   },
   {
+    "value": 2459,
+    "name": "Yellow Split Grizzle",
+    "tier": 0,
+    "opacity": 100
+  },
+  {
     "value": 682,
     "name": "Yellow Tamaskan Unders",
     "tier": 7,
@@ -14136,6 +15630,12 @@
     "opacity": 100
   },
   {
+    "value": 2431,
+    "name": "Zircon Gentle Sides",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
     "value": 64,
     "name": "Zircon Highlights",
     "tier": 6,
@@ -14150,6 +15650,12 @@
   {
     "value": 849,
     "name": "Zircon Inverted Panda",
+    "tier": 6,
+    "opacity": 100
+  },
+  {
+    "value": 2518,
+    "name": "Zircon Light Points",
     "tier": 6,
     "opacity": 100
   },
